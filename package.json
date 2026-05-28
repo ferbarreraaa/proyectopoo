@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "html2pdf.js": "^0.14.0",
+    "node-html-to-image": "^5.0.0"
+  }
+}
